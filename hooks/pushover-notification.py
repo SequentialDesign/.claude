@@ -29,6 +29,7 @@ message = f"Session {session_id[:8]} finished at {timestamp}\nWorking directory:
 data = {
     "token": PUSHOVER_TOKEN,
     "user": PUSHOVER_USER,
+    "device": "iphone15",  # Send only to iPhone 15
     "title": title,
     "message": message,
     "priority": 0,  # Normal priority
