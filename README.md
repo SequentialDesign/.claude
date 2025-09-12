@@ -1,3 +1,5 @@
+# Quick Overview (read this)
+
 This is a mess—it's literally a repo of my ~/.claude directory. Not everything is actively used, but a good place to get inspiration is from the /agents, /commands, and /output-styles directories.
 
 You may notice I have an agents-library and an mcp-library too—those are because I have a custom slash command that installs agents and mcps into my local project.
